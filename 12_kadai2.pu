@@ -1,0 +1,12 @@
+@startuml
+participant "Main Function" as Main
+participant "calculate()" as Calc
+participant "getInput()" as Input
+
+Main -> Calc: データの計算を要求
+Calc -> Input: 入力データを要求
+Input --> Calc: 入力データを返す
+Calc --> Main: 計算結果を返す
+Main -> Main: 計算結果を出力
+
+@enduml
